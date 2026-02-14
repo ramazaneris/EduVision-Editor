@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>SuccessWindow</class>
+    <widget class="QDialog" name="SuccessWindow">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>350</width>
+                <height>150</height>
+            </rect>
+        </property>
+        <property name="windowTitle">
+            <string>Başarılı</string>
+        </property>
+        <property name="styleSheet">
+            <string notr="true">QDialog { background-color: #121214; } QLabel { color: #30D158;
+                font-family: 'Segoe UI Semibold'; font-size: 16px; } QPushButton { background:
+                #30D158; color: white; border-radius: 8px; font-weight: bold; }</string>
+        </property>
+        <widget class="QLabel" name="label">
+            <property name="geometry">
+                <rect>
+                    <x>0</x>
+                    <y>30</y>
+                    <width>350</width>
+                    <height>40</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Operation completed successfully!</string>
+            </property>
+            <property name="alignment">
+                <set>Qt::AlignCenter</set>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="btnOk">
+            <property name="geometry">
+                <rect>
+                    <x>125</x>
+                    <y>90</y>
+                    <width>100</width>
+                    <height>35</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>OK</string>
+            </property>
+        </widget>
+    </widget>
+</ui>

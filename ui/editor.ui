@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>MainWindow</class>
+    <widget class="QMainWindow" name="MainWindow">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>1200</width>
+                <height>850</height>
+            </rect>
+        </property>
+        <property name="styleSheet">
+            <string notr="true">
+                QMainWindow { background-color: #050505; }
+                #MainGlass {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 rgba(65, 65, 75, 220),
+                stop:1 rgba(30, 30, 35, 240));
+                border-radius: 30px; border: 1px solid rgba(255, 255, 255, 0.15);
+                }
+                QLabel { color: #ffffff; font-family: 'Segoe UI Semibold'; font-size: 13px; }
+                QCheckBox { color: #ffffff; font-size: 13px; font-weight: bold; spacing: 10px; }
+                QPushButton { background-color: rgba(255, 255, 255, 0.12); border-radius: 12px;
+                color: white; font-weight: bold; }
+                QPushButton:hover { background-color: #007AFF; }
+                QLineEdit { background: rgba(0, 0, 0, 0.7); border: 1px solid #444; color: #00FFCC;
+                border-radius: 6px; font-size: 14px; padding-left: 5px; }
+                QSlider::groove:horizontal { background: rgba(255,255,255,0.1); height: 6px;
+                border-radius: 3px; }
+                QSlider::handle:horizontal { background: #007AFF; width: 16px; margin: -5px 0;
+                border-radius: 8px; }
+            </string>
+        </property>
+        <widget class="QWidget" name="centralwidget">
+            <widget class="QFrame" name="MainGlass">
+                <property name="geometry">
+                    <rect>
+                        <x>15</x>
+                        <y>15</y>
+                        <width>1170</width>
+                        <height>780</height>
+                    </rect>
+                </property>
+                <widget class="QLabel" name="videoDisplay">
+                    <property name="geometry">
+                        <rect>
+                            <x>20</x>
+                            <y>20</y>
+                            <width>860</width>
+                            <height>540</height>
+                        </rect>
+                    </property>
+                    <property name="styleSheet">
+                        <string>background: #000; border-radius: 20px;</string>
+                    </property>
+                    <property name="text">
+                        <string>PLEASE UPLOAD A VIDEO</string>
+                    </property>
+                    <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                    </property>
+                </widget>
+                <widget class="QSlider" name="videoSlider">
+                    <property name="geometry">
+                        <rect>
+                            <x>20</x>
+                            <y>575</y>
+                            <width>860</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="orientation">
+                        <enum>Qt::Horizontal</enum>
+                    </property>
+                </widget>
+                <widget class="QLabel" name="lblTime">
+                    <property name="geometry">
+                        <rect>
+                            <x>700</x>
+                            <y>605</y>
+                            <width>180</width>
+                            <height>25</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>00:00:00 / 00:00:00</string>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnPlay">
+                    <property name="geometry">
+                        <rect>
+                            <x>20</x>
+                            <y>605</y>
+                            <width>110</width>
+                            <height>45</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>STOP</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkOptical">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>30</y>
+                            <width>240</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Optical Flow</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkGray">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>65</y>
+                            <width>240</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Gray Scale</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkEdges">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>100</y>
+                            <width>240</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Edge Detection</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkFace">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>135</y>
+                            <width>110</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Face Detection</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkBlur">
+                    <property name="geometry">
+                        <rect>
+                            <x>1010</x>
+                            <y>135</y>
+                            <width>110</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Blur</string>
+                    </property>
+                </widget>
+                <widget class="QCheckBox" name="checkText">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>170</y>
+                            <width>240</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Custom Text</string>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editCustomText">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>200</y>
+                            <width>240</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>Ramco</string>
+                    </property>
+                </widget>
+                <widget class="QLabel" name="l_text_speed">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>235</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>TEXT SPEED</string>
+                    </property>
+                </widget>
+                <widget class="QSlider" name="textSpeedSlider">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>255</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="minimum">
+                        <number>1</number>
+                    </property>
+                    <property name="maximum">
+                        <number>30</number>
+                    </property>
+                    <property name="value">
+                        <number>10</number>
+                    </property>
+                    <property name="orientation">
+                        <enum>Qt::Horizontal</enum>
+                    </property>
+                </widget>
+                <widget class="QLabel" name="l_v_speed">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>280</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>VIDEO SPEED: 1.0x</string>
+                    </property>
+                </widget>
+                <widget class="QSlider" name="videoSpeedSlider">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>300</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="minimum">
+                        <number>25</number>
+                    </property>
+                    <property name="maximum">
+                        <number>400</number>
+                    </property>
+                    <property name="value">
+                        <number>100</number>
+                    </property>
+                    <property name="orientation">
+                        <enum>Qt::Horizontal</enum>
+                    </property>
+                </widget>
+                <widget class="QLabel" name="l_area">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>330</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>AREA CUT (X1,Y1,X2,Y2)</string>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editX1">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>355</y>
+                            <width>55</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editY1">
+                    <property name="geometry">
+                        <rect>
+                            <x>960</x>
+                            <y>355</y>
+                            <width>55</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editX2">
+                    <property name="geometry">
+                        <rect>
+                            <x>1020</x>
+                            <y>355</y>
+                            <width>55</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editY2">
+                    <property name="geometry">
+                        <rect>
+                            <x>1080</x>
+                            <y>355</y>
+                            <width>55</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnAreaCut">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>390</y>
+                            <width>240</width>
+                            <height>40</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>📐 AREA CUT and SAVE</string>
+                    </property>
+                </widget>
+                <widget class="QLabel" name="l_time">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>440</y>
+                            <width>240</width>
+                            <height>20</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>TIME CUT (HH:MM:SS)</string>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editStart">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>465</y>
+                            <width>115</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>00:00:00</string>
+                    </property>
+                </widget>
+                <widget class="QLineEdit" name="editEnd">
+                    <property name="geometry">
+                        <rect>
+                            <x>1025</x>
+                            <y>465</y>
+                            <width>115</width>
+                            <height>30</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>00:00:10</string>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnCut">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>500</y>
+                            <width>240</width>
+                            <height>40</height>
+                        </rect>
+                    </property>
+                    <property name="styleSheet">
+                        <string>background-color: rgba(255,150,0,0.2); border: 1px solid #FF9600;</string>
+                    </property>
+                    <property name="text">
+                        <string>✂ TIME CUT (RAW)</string>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnExport">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>555</y>
+                            <width>240</width>
+                            <height>50</height>
+                        </rect>
+                    </property>
+                    <property name="styleSheet">
+                        <string>background-color: rgba(48,209,88,0.2); border: 1px solid #30D158;</string>
+                    </property>
+                    <property name="text">
+                        <string>📥 EXPORT</string>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnSS">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>615</y>
+                            <width>240</width>
+                            <height>40</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>📸 SCREENSHOT</string>
+                    </property>
+                </widget>
+                <widget class="QPushButton" name="btnReverse">
+                    <property name="geometry">
+                        <rect>
+                            <x>900</x>
+                            <y>720</y>
+                            <width>240</width>
+                            <height>45</height>
+                        </rect>
+                    </property>
+                    <property name="text">
+                        <string>⏪ REVERSE AND SAVE</string>
+                    </property>
+                </widget>
+            </widget>
+        </widget>
+        <widget class="QMenuBar" name="menubar">
+            <property name="geometry">
+                <rect>
+                    <x>0</x>
+                    <y>0</y>
+                    <width>1200</width>
+                    <height>21</height>
+                </rect>
+            </property>
+            <widget class="QMenu" name="menuDosya">
+                <property name="title">
+                    <string>File</string>
+                </property>
+                <addaction name="actionVideoYukle" />
+            </widget>
+            <addaction name="menuDosya" />
+        </widget>
+        <action name="actionVideoYukle">
+            <property name="text">
+                <string>Upload Video</string>
+            </property>
+        </action>
+    </widget>
+    <resources />
+    <connections />
+</ui>

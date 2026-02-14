@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>SavingWindow</class>
+    <widget class="QDialog" name="SavingWindow">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>400</width>
+                <height>150</height>
+            </rect>
+        </property>
+        <property name="windowTitle">
+            <string>Saving...</string>
+        </property>
+        <property name="styleSheet">
+            <string notr="true">QDialog { background-color: #1c1c1e; } QLabel { color: white;
+                font-family: 'Segoe UI Semibold'; font-size: 14px; } QProgressBar {
+                background-color: #2c2c2e; border: 1px solid #3a3a3c; border-radius: 5px;
+                text-align: center; color: white; } QProgressBar::chunk { background-color: #007AFF;
+                border-radius: 4px; }</string>
+        </property>
+        <widget class="QLabel" name="label">
+            <property name="geometry">
+                <rect>
+                    <x>20</x>
+                    <y>20</y>
+                    <width>360</width>
+                    <height>30</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Video is being processed and saved...</string>
+            </property>
+            <property name="alignment">
+                <set>Qt::AlignCenter</set>
+            </property>
+        </widget>
+        <widget class="QProgressBar" name="progressBar">
+            <property name="geometry">
+                <rect>
+                    <x>30</x>
+                    <y>70</y>
+                    <width>340</width>
+                    <height>30</height>
+                </rect>
+            </property>
+            <property name="value">
+                <number>0</number>
+            </property>
+        </widget>
+    </widget>
+</ui>

@@ -1,0 +1,6 @@
+# Image Processing
+opencv-python
+numpy
+
+# GUI and Multithreading
+PyQt5

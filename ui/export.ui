@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>ExportDialog</class>
+    <widget class="QDialog" name="ExportDialog">
+        <property name="geometry">
+            <rect>
+                <x>0</x>
+                <y>0</y>
+                <width>450</width>
+                <height>180</height>
+            </rect>
+        </property>
+        <property name="windowTitle">
+            <string>Export Video</string>
+        </property>
+        <property name="styleSheet">
+            <string>QDialog { background-color: #121214; } QLabel { color: white; } QPushButton {
+                background: #007AFF; color: white; border-radius: 8px; font-weight: bold; }
+                QLineEdit { background: #222; color: #00FFCC; border: 1px solid #444; border-radius:
+                5px; }</string>
+        </property>
+        <widget class="QLabel" name="label">
+            <property name="geometry">
+                <rect>
+                    <x>20</x>
+                    <y>30</y>
+                    <width>150</width>
+                    <height>20</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Export Path:</string>
+            </property>
+        </widget>
+        <widget class="QLineEdit" name="editPath">
+            <property name="geometry">
+                <rect>
+                    <x>20</x>
+                    <y>60</y>
+                    <width>310</width>
+                    <height>35</height>
+                </rect>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="btnBrowse">
+            <property name="geometry">
+                <rect>
+                    <x>340</x>
+                    <y>60</y>
+                    <width>90</width>
+                    <height>35</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>Browse...</string>
+            </property>
+        </widget>
+        <widget class="QPushButton" name="btnOk">
+            <property name="geometry">
+                <rect>
+                    <x>125</x>
+                    <y>120</y>
+                    <width>200</width>
+                    <height>40</height>
+                </rect>
+            </property>
+            <property name="text">
+                <string>START</string>
+            </property>
+        </widget>
+    </widget>
+</ui>

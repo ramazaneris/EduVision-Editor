@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Media and Exports
+exports/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
